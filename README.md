@@ -8,6 +8,8 @@
 
 <p align="center"><a href="#features">Features</a> &bull; <a href="#install">Install</a> &bull; <a href="#usage">Usage</a> &bull; <a href="#uninstall"> Uninstall </a> &bull;<a href="#limitations"> Limitations </a> &bull; <a href="#technical-details"> Technical Details </a> &bull; <a href="#building"> Building </a> &bull; <a href="#donate"> Donate </a></p>
 
+<p align="center"><a href="https://github.com/delfuria/Battery-Toolkit-Next/issues/new/choose"><b>Report a bug or request a feature</b></a></p>
+
 -----
 
 # Differences from Battery Toolkit
