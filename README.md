@@ -166,6 +166,12 @@ Apps, including Battery Toolkit Next, cannot control the charge state when the m
 
 Note that sleep should usually be disabled when the power adapter is disabled, as this will exit Clamshell mode and the machine will sleep immediately if the lid is closed. Refer to the toggle in the Settings dialog (see **Fig. 1**).
 
+# Reporting Issues
+
+Found a bug or have a suggestion? [Open an issue](https://github.com/delfuria/Battery-Toolkit-Next/issues/new/choose).
+For bugs, please include your Mac model, macOS version and Battery Toolkit
+Next version.
+
 # Technical Details
 
 * Based on IOPowerManagement events to minimize resource usage, especially when not connected to power

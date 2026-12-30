@@ -1,0 +1,62 @@
+name: Bug report
+description: Report a problem with Battery Toolkit Next
+labels: ["bug"]
+body:
+  - type: input
+    id: app-version
+    attributes:
+      label: Battery Toolkit Next version
+      placeholder: "2.0.3"
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      description: Apple menu > About This Mac. Include the build number if possible (click the version in System Settings > General > About).
+      placeholder: "15.8 (build number)"
+    validations:
+      required: true
+  - type: input
+    id: mac-model
+    attributes:
+      label: Mac model
+      description: Model and chip. Only Apple Silicon Macs are supported.
+      placeholder: "MacBook Pro 14-inch, M3 Pro"
+    validations:
+      required: true
+  - type: dropdown
+    id: install-method
+    attributes:
+      label: Installation method
+      options:
+        - Homebrew
+        - Manual download
+        - Built from source
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead. Include the exact text of any error message.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: textarea
+    id: settings
+    attributes:
+      label: Charging settings and state
+      description: For charging problems, include the lower and upper limits, the current battery percentage, and whether the power adapter is connected.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional information
+      description: Screenshots, logs, or other battery apps in use. Remove any personal information first.
